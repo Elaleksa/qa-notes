@@ -1,11 +1,11 @@
 title: EA / QA Notes
-description: A starter template for a Jeykll site using the Just the Docs theme!
+description: Study notes on software testing
+url: https://elaleksa.github.io
+
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
-
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Profile: https://elaleksap.com
 defaults:
   - scope:
       path: ""
